@@ -20,7 +20,7 @@ export const beSomeoneWorthCalling: Post = {
     h.p(
       'A few years earlier I was really focused on competitive gaming with a game called Arena of Valor. I played more than I’d like to admit, and the people I played with became friends.',
     ),
-    h.p('We signed with Allegiance, an esports organization, got paid to play full time, and made it to the world championships twice. After the second tournament, I set my sights on becoming a software engineer full time, thinking I was done with gaming.'),
+    h.p('We signed with Allegiance, an esports organization, got paid to play full time, and made it to the world championship twice. After the second tournament, I set my sights on becoming a software engineer full time, thinking I was done with gaming.'),
     h.p(
       'Two years later, one of those same teammates reached out. Sentinels, another esports organization, was putting together a Wild Rift team and needed another player. Wild Rift is the mobile version of League of Legends.',
     ),
